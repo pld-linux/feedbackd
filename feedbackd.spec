@@ -26,7 +26,7 @@ BuildRequires:	meson >= 1.0.0
 BuildRequires:	ninja >= 1.5
 BuildRequires:	pkgconfig
 BuildRequires:	rpm-build >= 4.6
-BuildRequires:	rpmbuild(macros) >= 2.029
+BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	vala
 Requires(post,postun):	glib2 >= 1:2.50.0
 Requires:	gmobile >= 0.1.0
