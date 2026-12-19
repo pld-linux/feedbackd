@@ -29,6 +29,7 @@ BuildRequires:	pkgconfig
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	udev-devel
+BuildRequires:	umockdev-devel
 BuildRequires:	vala
 Requires(pre):	/usr/bin/getgid
 Requires(pre):	/usr/sbin/groupadd
